@@ -16,12 +16,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Cockpit manifest2po\n"
+"X-Generator: Weblate 2026.12.2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-18 09:15+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 18:48+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://l10n.opensuse.org/projects/cockpit/cockpit-"
+"subscriptions/lv/>\n"
 "Language: lv\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
@@ -29,139 +30,142 @@ msgstr ""
 #: org.opensuse.cockpit_subscriptions.metainfo.xml:6
 #: org.opensuse.cockpit_subscriptions.metainfo.xml:8
 msgid "A cockpit module for managing subscriptions"
-msgstr ""
+msgstr "Cockpit modulis abonementu pārvaldībai"
 
 #: src/components/subscription_list.tsx:55
 msgid "Are you sure you want to de-register this system?"
-msgstr ""
+msgstr "Vai tiešām atreģistrēt šo sistēmu?"
 
 #: src/app.tsx:271
 msgid "Available Extensions"
-msgstr ""
+msgstr "Pieejamie paplašinājumi"
 
 #: src/components/confirmation_dialog.tsx:43
 msgid "Cancel"
-msgstr ""
+msgstr "Atcelt"
 
 #: src/index.html:20
 msgid "Cockpit Subscriptions"
-msgstr ""
+msgstr "Cockpit abonementi"
 
 #: src/components/register_code_form.tsx:58
 msgid "Custom"
-msgstr ""
+msgstr "Pielāgots"
 
 #: src/components/subscription_list.tsx:56
 msgid "De-register"
-msgstr ""
+msgstr "Atreģistrēt"
 
 #: src/components/confirmation_dialog.tsx:36
 msgid "Delete"
-msgstr ""
+msgstr "Dzēst"
 
 #: src/app.tsx:251
 msgid "Edit Settings"
-msgstr ""
+msgstr "Rediģēt iestatījumus"
 
 #: src/components/register_code_form.tsx:82
 msgid "Email"
-msgstr ""
+msgstr "E-pasts"
 
 #: src/components/subscription_list.tsx:47
 msgid "Expires:"
-msgstr ""
+msgstr "Derīgs līdz:"
 
 #: src/app.tsx:194
 msgid "Failed to activate product"
-msgstr ""
+msgstr "Neizdevās aktivizēt produktu"
 
 #: src/app.tsx:160 src/app.tsx:169
 msgid "Failed to deactivate product"
-msgstr ""
+msgstr "Neizdevās deaktivizēt produktu"
 
 #: src/app.tsx:131
 msgid "Failed to register system"
-msgstr ""
+msgstr "Neizdevās reģistrēt sistēmu"
 
 #: src/app.tsx:94
 msgid "Failed to retrieve extensions"
-msgstr ""
+msgstr "Neizdevās iegūt paplašinājumus"
 
 #: src/app.tsx:77
 msgid "Failed to retrieve subscriptions"
-msgstr ""
+msgstr "Neizdevās iegūt abonementus"
 
 #: src/components/settings_form.tsx:100
 msgid "Language"
-msgstr ""
+msgstr "Valoda"
 
 #: src/components/subscription_list.tsx:28
 msgid "Loading Subscriptions"
-msgstr ""
+msgstr "Ielādē abonementus"
 
 #: src/components/settings_form.tsx:85
 msgid "Proxy Url"
-msgstr ""
+msgstr "Starpniekservera URL"
 
 #: src/components/reboot_dialog.tsx:24
 msgid "Reboot"
-msgstr ""
+msgstr "Pārstartēt"
 
 #: src/components/register_code_form.tsx:89
 #: src/components/subscription_list.tsx:63
 msgid "Register"
-msgstr ""
+msgstr "Reģistrēt"
 
 #: src/app.tsx:256
 msgid "Register a new subscription"
-msgstr ""
+msgstr "Reģistrēt jaunu abonementu"
 
 #: src/app.tsx:263
 msgid "Registered Subscriptions"
-msgstr ""
+msgstr "Reģistrētie abonementi"
 
 #: src/components/register_code_form.tsx:77
 msgid "Registration Code"
-msgstr ""
+msgstr "Reģistrācijas kods"
 
 #: src/components/register_code_form.tsx:54
 msgid "Registration Server"
-msgstr ""
+msgstr "Reģistrācijas serveris"
 
 #: src/components/register_code_form.tsx:57
 msgid "SUSE Customer Center (SCC)"
-msgstr ""
+msgstr "SUSE Customer Center (SCC)"
 
 #: src/components/register_code_form.tsx:67
 msgid "Server URL"
-msgstr ""
+msgstr "Servera URL"
 
 #: src/components/settings_dialog.tsx:20
 msgid "Settings"
-msgstr ""
+msgstr "Iestatījumi"
 
 #: src/manifest.json:0 org.opensuse.cockpit_subscriptions.metainfo.xml:5
 msgid "Subscriptions"
-msgstr ""
+msgstr "Abonementi"
 
 #: src/components/subscription_list.tsx:55
 msgid "This action cannot be undone"
-msgstr ""
+msgstr "Šo darbību nevar atsaukt"
 
 #: src/components/reboot_dialog.tsx:18
 msgid "This requires a reboot"
-msgstr ""
+msgstr "Nepieciešama pārstartēšana"
 
 #: src/components/reboot_dialog.tsx:21
 msgid ""
 "This requires a reboot to take effect. If you don't reboot now, this change "
 "might not be included"
 msgstr ""
+"Lai izmaiņas stātos spēkā, nepieciešama pārstartēšana. Ja nepārstartēsiet "
+"tagad, šīs izmaiņas var netikt iekļautas"
 
 #: src/app.tsx:231
 msgid "Viewing or modifying subscriptions requires administrative access."
 msgstr ""
+"Lai skatītu vai mainītu abonementus, nepieciešama administratīvā piekļuve."
 
 #: src/components/settings_form.tsx:108
 msgid "save"
-msgstr ""
+msgstr "saglabāt"
